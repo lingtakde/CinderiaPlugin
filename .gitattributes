@@ -10,4 +10,5 @@
 *.dll binary
 *.png binary
 *.jpg binary
+*.webp binary
 *.ico binary
