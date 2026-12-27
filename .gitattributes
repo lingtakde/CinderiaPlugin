@@ -1,0 +1,13 @@
+# 默认使用 LF 换行，避免 core.autocrlf 将源文件转为 CRLF
+* text=auto eol=lf
+
+# Visual Studio 解决方案与工程文件使用 CRLF
+*.sln text eol=crlf
+*.csproj text eol=crlf
+
+# 二进制文件
+*.bundle binary
+*.dll binary
+*.png binary
+*.jpg binary
+*.ico binary
